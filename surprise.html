@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>My Heart ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<div class="container">
+  <input id="pass" placeholder="Secret Code ❤️">
+  <button onclick="unlock()">Unlock</button>
+
+  <div id="proposal" hidden>
+    <div class="heart">❤️</div>
+    <h1 class="glow">My Dearest <span id="herName2"></span></h1>
+
+    <p class="message">
+      You made my life brighter without even trying.  
+      I want every New Year with you… forever 💍
+    </p>
+
+    <h2 class="proposal">Will You Be Mine Forever? 💖</h2>
+  </div>
+</div>
+
+<script>
+const SECRET = "LOVE2026";
+function unlock(){
+  if(pass.value === SECRET){
+    proposal.hidden = false;
+  } else {
+    alert("Wrong code 😅");
+  }
+}
+herName2.innerText="Geetika";
+</script>
+
+<script src="fireworks.js"></script>
+</body>
+</html>
